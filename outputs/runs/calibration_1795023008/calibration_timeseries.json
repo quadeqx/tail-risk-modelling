@@ -1,0 +1,49 @@
+{
+  "observations": 1826,
+  "filled_gaps": 0,
+  "dt_years": 0.0027397260273972603,
+  "stats": {
+    "n": 1826,
+    "mean": 0.0014045678122546223,
+    "std_dev": 0.03486127717448226,
+    "skewness": -1.707661877735834,
+    "excess_kurtosis": 27.446893467380626,
+    "jarque_bera": 58203.47589947707,
+    "min": -0.510486401765031,
+    "max": 0.1787161109014573
+  },
+  "black": {
+    "model": {
+      "sigma": 0.6660237652487848
+    },
+    "method": "TimeSeriesMoments",
+    "objective": 0.0,
+    "observations": 1826,
+    "evaluations": 0
+  },
+  "merton": {
+    "model": {
+      "sigma": 0.2917758139543496,
+      "lambda": 199.99999636788374,
+      "mu_j": -0.00175379081827509,
+      "sigma_j": 0.04005058363898617
+    },
+    "method": "TimeSeriesMle",
+    "objective": -3797.938485538496,
+    "observations": 1826,
+    "evaluations": 6160
+  },
+  "heston": {
+    "model": {
+      "kappa": 15.114589246354845,
+      "theta": 0.4219432148233981,
+      "xi": 2.837463068936559,
+      "rho": -0.023596605993541193,
+      "v0": 0.8596111894504082
+    },
+    "method": "TimeSeriesFilteredMle",
+    "objective": -3812.5830270752353,
+    "observations": 1826,
+    "evaluations": 6267
+  }
+}

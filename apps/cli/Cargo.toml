@@ -1,0 +1,18 @@
+[package]
+name = "risk-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "risk"
+path = "src/main.rs"
+
+[dependencies]
+btc-data = { path = "../../crates/data" }
+btc-models = { path = "../../crates/models" }
+btc-calibration = { path = "../../crates/calibration" }
+anyhow.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true

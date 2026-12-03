@@ -1,0 +1,7 @@
+[package]
+name = "btc-simulation"
+version.workspace = true
+edition.workspace = true
+autobenches = false
+
+[dependencies]

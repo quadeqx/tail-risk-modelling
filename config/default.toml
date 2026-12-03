@@ -1,0 +1,29 @@
+[data]
+futures_dir = "data/futures/8h"
+cache_path = "data/futures/cache_8h.csv"   # merged klines; rebuilt automatically when source files change
+start = "2020-01-01"                       # quoted strings, not TOML native dates
+end = "2024-12-31"
+frequency = "daily"                        # "daily" | "eight_hour"
+annualisation_days = 365.0
+
+[optimiser]
+seed = 42
+population = 40
+generations = 150
+mutation = 0.7
+crossover = 0.85
+tolerance = 1e-8
+polish_iterations = 800
+enforce_feller = true
+
+[likelihood]
+max_jumps = 20                             # J_max in Eq. 3.9
+particles = 1000
+filter_seed = 7
+
+[options]                                  # only used with `risk calibrate --options <file>`
+risk_free_rate = 0.0
+min_maturity_days = 2.0
+
+[output]
+dir = "outputs/runs"

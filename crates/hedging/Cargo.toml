@@ -1,0 +1,7 @@
+[package]
+name = "btc-hedging"
+version.workspace = true
+edition.workspace = true
+
+
+[dependencies]
